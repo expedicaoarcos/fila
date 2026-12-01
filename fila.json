@@ -1,7 +1,7 @@
 [
   {
     "posicao": 1,
-    "placa": "TCF5B05",
+    "placa": "BRY5B62",
     "produto": "Cimento granel",
     "tipo": "CIF"
   },
@@ -26,6 +26,12 @@
   {
     "posicao": 3,
     "placa": "AUI1D15",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 4,
+    "placa": "RSN0J40",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
