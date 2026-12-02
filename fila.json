@@ -7,12 +7,6 @@
   },
   {
     "posicao": 1,
-    "placa": "LLN2G33",
-    "produto": "Cimento ensacado",
-    "tipo": "CIF"
-  },
-  {
-    "posicao": 1,
     "placa": "TPX3D95",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
@@ -134,6 +128,24 @@
   {
     "posicao": 21,
     "placa": "QWY1F58",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 22,
+    "placa": "RYK7A70",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 23,
+    "placa": "NPH9H86",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 24,
+    "placa": "ITI4F00",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
