@@ -6,9 +6,15 @@
     "tipo": "FOB"
   },
   {
-    "posicao": 1,
-    "placa": "QXY9E78",
-    "produto": "Cimento ensacado",
+    "posicao": 2,
+    "placa": "CSK4726",
+    "produto": "Cimento granel",
     "tipo": "FOB"
+  },
+  {
+    "posicao": 1,
+    "placa": "GLQ6614",
+    "produto": "Cimento ensacado",
+    "tipo": "CIF"
   }
 ]
