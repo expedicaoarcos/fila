@@ -19,12 +19,6 @@
   },
   {
     "posicao": 1,
-    "placa": "SOP8I98",
-    "produto": "Cimento ensacado",
-    "tipo": "CIF"
-  },
-  {
-    "posicao": 2,
     "placa": "SOP8F98",
     "produto": "Cimento ensacado",
     "tipo": "CIF"
@@ -374,6 +368,12 @@
   {
     "posicao": 56,
     "placa": "FCH2G38",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 57,
+    "placa": "TQC2H20",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
