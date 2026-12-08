@@ -7,7 +7,13 @@
   },
   {
     "posicao": 2,
-    "placa": "TCL8J26",
+    "placa": "SIK5A62",
+    "produto": "Cimento granel",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 3,
+    "placa": "GDM8B35",
     "produto": "Cimento granel",
     "tipo": "FOB"
   },
@@ -338,6 +344,30 @@
   {
     "posicao": 51,
     "placa": "DBM4A25",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 52,
+    "placa": "TFA3H71",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 53,
+    "placa": "AFC9C12",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 54,
+    "placa": "TBP4B43",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 55,
+    "placa": "BWO7086",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
