@@ -7,18 +7,12 @@
   },
   {
     "posicao": 2,
-    "placa": "RNT9B82",
-    "produto": "Cimento granel",
-    "tipo": "FOB"
-  },
-  {
-    "posicao": 3,
     "placa": "RFD9C51",
     "produto": "Cimento granel",
     "tipo": "FOB"
   },
   {
-    "posicao": 4,
+    "posicao": 3,
     "placa": "PQT2J30",
     "produto": "Cimento granel",
     "tipo": "FOB"
@@ -266,6 +260,12 @@
   {
     "posicao": 41,
     "placa": "NYU2J77",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 42,
+    "placa": "RNM2H25",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
