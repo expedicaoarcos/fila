@@ -6,9 +6,21 @@
     "tipo": "FOB"
   },
   {
+    "posicao": 2,
+    "placa": "RNT9B82",
+    "produto": "Cimento granel",
+    "tipo": "FOB"
+  },
+  {
     "posicao": 1,
     "placa": "KWF4F20",
     "produto": "Cimento ensacado",
     "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 1,
+    "placa": "OMB6A40",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
   }
 ]
