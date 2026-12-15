@@ -13,13 +13,19 @@
   },
   {
     "posicao": 3,
-    "placa": "FIG1218",
+    "placa": "URO5A45",
     "produto": "Cimento granel",
     "tipo": "FOB"
   },
   {
     "posicao": 1,
     "placa": "QQI5E57",
+    "produto": "Cimento ensacado",
+    "tipo": "CIF"
+  },
+  {
+    "posicao": 2,
+    "placa": "GOA6A71",
     "produto": "Cimento ensacado",
     "tipo": "CIF"
   },
@@ -34,5 +40,11 @@
     "placa": "QQT1G21",
     "produto": "Cimento ensacado",
     "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 1,
+    "placa": "JZX3728",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
   }
 ]
