@@ -43,6 +43,12 @@
   },
   {
     "posicao": 8,
+    "placa": "TCL8J26",
+    "produto": "Cimento granel",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 9,
     "placa": "SIQ8I54",
     "produto": "Cimento granel",
     "tipo": "FOB"
@@ -56,6 +62,12 @@
   {
     "posicao": 2,
     "placa": "QAV5J31",
+    "produto": "Cimento ensacado",
+    "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 3,
+    "placa": "BUP1J73",
     "produto": "Cimento ensacado",
     "tipo": "Transferencia (FCA)"
   },
