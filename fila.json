@@ -13,12 +13,6 @@
   },
   {
     "posicao": 1,
-    "placa": "HKM3A30",
-    "produto": "Cimento ensacado",
-    "tipo": "Transferencia (FCA)"
-  },
-  {
-    "posicao": 1,
     "placa": "HOA1E12",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
@@ -50,6 +44,12 @@
   {
     "posicao": 6,
     "placa": "SHT9H69",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 7,
+    "placa": "NPH9H86",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
