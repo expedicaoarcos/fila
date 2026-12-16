@@ -7,6 +7,12 @@
   },
   {
     "posicao": 1,
+    "placa": "BAT2I30",
+    "produto": "Cimento ensacado",
+    "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 1,
     "placa": "PDU4B19",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
@@ -19,12 +25,6 @@
   },
   {
     "posicao": 3,
-    "placa": "BEU4F55",
-    "produto": "Cimento ensacado",
-    "tipo": "FOB"
-  },
-  {
-    "posicao": 4,
     "placa": "QWV2257",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
