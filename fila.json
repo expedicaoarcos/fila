@@ -13,7 +13,7 @@
   },
   {
     "posicao": 3,
-    "placa": "TXT1I51",
+    "placa": "OLB4B71",
     "produto": "Cimento granel",
     "tipo": "FOB"
   },
@@ -22,5 +22,17 @@
     "placa": "NVP6G66",
     "produto": "Cimento ensacado",
     "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 2,
+    "placa": "AYB5I98",
+    "produto": "Cimento ensacado",
+    "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 1,
+    "placa": "QHS2B00",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
   }
 ]
