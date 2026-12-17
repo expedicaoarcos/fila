@@ -6,12 +6,6 @@
     "tipo": "FOB"
   },
   {
-    "posicao": 2,
-    "placa": "SIQ8I54",
-    "produto": "Cimento granel",
-    "tipo": "FOB"
-  },
-  {
     "posicao": 1,
     "placa": "HFP8F50",
     "produto": "Cimento ensacado",
@@ -62,6 +56,12 @@
   {
     "posicao": 8,
     "placa": "FTS0B69",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 9,
+    "placa": "SWO9H47",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
