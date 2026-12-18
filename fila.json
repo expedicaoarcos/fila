@@ -13,7 +13,19 @@
   },
   {
     "posicao": 1,
+    "placa": "MRN5G70",
+    "produto": "Cimento ensacado",
+    "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 1,
     "placa": "CUD2I53",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 2,
+    "placa": "TQL3C38",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
