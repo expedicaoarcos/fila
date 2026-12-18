@@ -13,13 +13,19 @@
   },
   {
     "posicao": 1,
+    "placa": "GKV5F69",
+    "produto": "Cimento ensacado",
+    "tipo": "CIF"
+  },
+  {
+    "posicao": 1,
     "placa": "HKE0J91",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   },
   {
     "posicao": 2,
-    "placa": "TFT4F52",
+    "placa": "JDK9B06",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
