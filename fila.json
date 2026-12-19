@@ -12,6 +12,12 @@
     "tipo": "CIF"
   },
   {
+    "posicao": 2,
+    "placa": "SOL4E09",
+    "produto": "Cimento ensacado",
+    "tipo": "CIF"
+  },
+  {
     "posicao": 1,
     "placa": "RJG9D82",
     "produto": "Cimento ensacado",
@@ -26,6 +32,12 @@
   {
     "posicao": 1,
     "placa": "SIS2B78",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 2,
+    "placa": "NYR8H79",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
