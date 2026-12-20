@@ -6,9 +6,15 @@
     "tipo": "FOB"
   },
   {
-    "posicao": 2,
-    "placa": "EJW6A65",
-    "produto": "Cimento granel",
+    "posicao": 1,
+    "placa": "RJG9C62",
+    "produto": "Cimento ensacado",
+    "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 1,
+    "placa": "RYR5G73",
+    "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
 ]
