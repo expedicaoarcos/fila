@@ -6,18 +6,6 @@
     "tipo": "FOB"
   },
   {
-    "posicao": 2,
-    "placa": "PUV1B43",
-    "produto": "Cimento granel",
-    "tipo": "FOB"
-  },
-  {
-    "posicao": 1,
-    "placa": "GAS1D61",
-    "produto": "Cimento ensacado",
-    "tipo": "Transferencia (FCA)"
-  },
-  {
     "posicao": 1,
     "placa": "DPC3041",
     "produto": "Cimento ensacado",
@@ -31,12 +19,6 @@
   },
   {
     "posicao": 3,
-    "placa": "TED2D99",
-    "produto": "Cimento ensacado",
-    "tipo": "FOB"
-  },
-  {
-    "posicao": 4,
     "placa": "CUC3746",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
