@@ -7,6 +7,12 @@
   },
   {
     "posicao": 1,
+    "placa": "GLC5I74",
+    "produto": "Cimento ensacado",
+    "tipo": "CIF"
+  },
+  {
+    "posicao": 1,
     "placa": "RUX8H61",
     "produto": "Cimento ensacado",
     "tipo": "Transferencia (FCA)"
@@ -26,6 +32,12 @@
   {
     "posicao": 3,
     "placa": "FAW5J29",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 4,
+    "placa": "TQP4F65",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
