@@ -13,19 +13,19 @@
   },
   {
     "posicao": 1,
-    "placa": "EEF0E69",
-    "produto": "Cimento ensacado",
-    "tipo": "FOB"
-  },
-  {
-    "posicao": 2,
     "placa": "BCF2563",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   },
   {
-    "posicao": 3,
+    "posicao": 2,
     "placa": "RHK2B08",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 3,
+    "placa": "FAW5J29",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
