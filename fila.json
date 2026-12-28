@@ -1,13 +1,13 @@
 [
   {
     "posicao": 1,
-    "placa": "FUV7F64",
+    "placa": "SIA5B16",
     "produto": "Cimento granel",
-    "tipo": "FOB"
+    "tipo": "CIF"
   },
   {
     "posicao": 2,
-    "placa": "QXW9G59",
+    "placa": "FUV7F64",
     "produto": "Cimento granel",
     "tipo": "FOB"
   },
@@ -37,12 +37,6 @@
   },
   {
     "posicao": 1,
-    "placa": "SOP8I98",
-    "produto": "Cimento ensacado",
-    "tipo": "CIF"
-  },
-  {
-    "posicao": 1,
     "placa": "GAS1D61",
     "produto": "Cimento ensacado",
     "tipo": "Transferencia (FCA)"
@@ -56,6 +50,12 @@
   {
     "posicao": 3,
     "placa": "TPM6B34",
+    "produto": "Cimento ensacado",
+    "tipo": "Transferencia (FCA)"
+  },
+  {
+    "posicao": 4,
+    "placa": "EOC0F08",
     "produto": "Cimento ensacado",
     "tipo": "Transferencia (FCA)"
   },
@@ -116,6 +116,12 @@
   {
     "posicao": 10,
     "placa": "NKB7A40",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 11,
+    "placa": "HLD3716",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
