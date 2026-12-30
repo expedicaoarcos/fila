@@ -19,12 +19,6 @@
   },
   {
     "posicao": 1,
-    "placa": "HGC8D16",
-    "produto": "Cimento ensacado",
-    "tipo": "Transferencia (FCA)"
-  },
-  {
-    "posicao": 1,
     "placa": "CRY3F54",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
@@ -37,19 +31,19 @@
   },
   {
     "posicao": 3,
-    "placa": "ROO6D94",
-    "produto": "Cimento ensacado",
-    "tipo": "FOB"
-  },
-  {
-    "posicao": 4,
     "placa": "ROW2D35",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   },
   {
-    "posicao": 5,
+    "posicao": 4,
     "placa": "ROH3D23",
+    "produto": "Cimento ensacado",
+    "tipo": "FOB"
+  },
+  {
+    "posicao": 5,
+    "placa": "BEO6H88",
     "produto": "Cimento ensacado",
     "tipo": "FOB"
   }
